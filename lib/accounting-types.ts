@@ -288,8 +288,6 @@ export interface ParsedEquipmentAsset {
   salvageValue: number | null
   confidence: number
   messageToUser: string | null
-  remaining: number
-  resetAt: string
 }
 
 export interface PendingDepreciationBatch {
